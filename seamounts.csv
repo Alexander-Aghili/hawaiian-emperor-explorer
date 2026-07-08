@@ -1,0 +1,26 @@
+name,lat,lon,age,type,imp,maxKm
+Kamaʻehuʻakanaloa,18.92,-155.27,0.0,submarine,0.5,20
+Hawaiʻi (Kīlauea),19.42,-155.29,0.4,island,1.0,55
+Maui,20.71,-156.25,1.1,island,0.85,32
+Molokaʻi,21.13,-157.02,1.8,island,0.7,28
+Oʻahu,21.47,-157.98,3.0,island,0.85,28
+Niʻihau,21.90,-160.15,4.9,island,0.5,14
+Kauaʻi,22.08,-159.50,5.1,island,0.8,24
+Nihoa,23.06,-161.92,7.2,island,0.45,10
+Necker,23.58,-164.70,10.3,island,0.5,10
+French Frigate Shoals,23.87,-166.28,12.0,atoll,0.5,10
+Gardner Pinnacles,25.00,-168.00,12.3,island,0.45,10
+Laysan,25.77,-171.73,19.9,atoll,0.5,12
+Lisianski,26.07,-173.97,23.0,atoll,0.45,12
+Pearl & Hermes,27.83,-175.83,26.0,atoll,0.5,12
+Midway,28.20,-177.37,28.0,atoll,0.55,15
+Kure,28.40,-178.30,29.8,atoll,0.5,12
+Daikakuji,32.10,172.30,47.5,seamount,0.7,30
+Kōkō,35.30,171.60,49.1,seamount,0.75,40
+Kimmei,37.75,171.00,50.5,seamount,0.7,30
+Ōjin,38.00,170.70,55.2,seamount,0.75,35
+Nintoku,41.10,170.60,55.6,seamount,0.85,45
+Suiko,44.60,170.30,61.0,seamount,0.9,45
+Jimmu,47.00,168.80,65.0,seamount,0.75,35
+Detroit,51.40,167.60,76.0,seamount,0.9,45
+Meiji,53.20,164.70,82.0,seamount (oldest),0.85,40
